@@ -1,4 +1,10 @@
-﻿namespace MauiAppMinhasCompras
+﻿using MauiAppMinhasCompras.Helpers;
+using System.Globalization;
+{
+
+}
+
+namespace MauiAppMinhasCompras
 {
     public partial class App : Application
     {
