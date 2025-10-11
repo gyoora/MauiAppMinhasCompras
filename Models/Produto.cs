@@ -27,7 +27,7 @@ namespace MauiAppMinhasCompras.Models
 
         public double Preco {  get; set; }
 
-        public double total { get => Quantidade * Preco; }
+        public double Total { get => Quantidade * Preco; }
 
     } // Fecha classe
 } // Fecha namespace
