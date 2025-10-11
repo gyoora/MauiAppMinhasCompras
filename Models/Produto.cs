@@ -1,10 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Data;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using SQLite;
+﻿using SQLite;
 
 namespace MauiAppMinhasCompras.Models
 {
@@ -13,7 +7,6 @@ namespace MauiAppMinhasCompras.Models
         string _descricao;
 
         [PrimaryKey, AutoIncrement]
-
         public int Id { get; set; }
 
         public string Descricao {
@@ -34,7 +27,7 @@ namespace MauiAppMinhasCompras.Models
 
         public double Preco {  get; set; }
 
-        public double total { get; set; }
+        public double total { get => Quantidade * Preco; }
 
     } // Fecha classe
 } // Fecha namespace

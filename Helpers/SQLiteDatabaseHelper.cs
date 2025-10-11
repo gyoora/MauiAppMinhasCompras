@@ -1,15 +1,9 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using MauiAppMinhasCompras.Models;
-using ObjCRuntime;
+﻿using MauiAppMinhasCompras.Models;
 using SQLite;
 
 namespace MauiAppMinhasCompras.Helpers
 {
-        public class SQLiteDatabaseHelper
+    public class SQLiteDatabaseHelper
         {
             readonly SQLiteAsyncConnection _conn;
 
